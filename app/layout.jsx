@@ -1,4 +1,8 @@
 import "./globals.css";
+import Script from "next/script";
+
+const GA_MEASUREMENT_ID = "G-S7SKE5CL8T";
+
 export const metadata = {
   title: "ConvoRally — Trust Infrastructure for Multi-Party Projects",
   description: "ConvoRally keeps conversations, approvals, changes, and payments in one place — so nobody can say that's not what we agreed to.",
@@ -21,5 +25,28 @@ export const metadata = {
   metadataBase: new URL("https://convorally.com"),
 };
 export default function RootLayout({ children }) {
-  return (<html lang="en"><head><link rel="icon" href="/favicon.ico" sizes="any" /><link rel="apple-touch-icon" href="/apple-touch-icon.png" /></head><body>{children}</body></html>);
+  return (
+    <html lang="en">
+      <head>
+        <link rel="icon" href="/favicon.ico" sizes="any" />
+        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+      </head>
+      <body>
+        {children}
+        {/* Google Analytics (gtag.js) */}
+        <Script
+          src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}
+          strategy="afterInteractive"
+        />
+        <Script id="ga-init" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', '${GA_MEASUREMENT_ID}');
+          `}
+        </Script>
+      </body>
+    </html>
+  );
 }
