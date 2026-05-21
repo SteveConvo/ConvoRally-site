@@ -1,7 +1,59 @@
 {
   "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.convorally.com/#organization",
+      "name": "ConvoRally",
+      "url": "https://www.convorally.com/",
+      "logo": "https://www.convorally.com/cr-logo.png",
+      "description": "ConvoRally is trust infrastructure for multi-party projects — keeping conversations, approvals, changes, and proof in one searchable record.",
+      "founder": { "@type": "Person", "name": "Steve Batts" }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://www.convorally.com/sb406#article",
+      "headline": "Be Ready for Georgia SB 406 — the Property Owners' Bill of Rights",
+      "description": "Plain-English explainer of Georgia SB 406, the Property Owners' Bill of Rights Act — what it changes, when it takes effect, and what HOA boards and property managers need on the record.",
+      "url": "https://www.convorally.com/sb406",
+      "datePublished": "2026-05-14",
+      "dateModified": "2026-05-20",
+      "inLanguage": "en-US",
+      "image": "https://www.convorally.com/og/sb406.jpg",
+      "author": { "@id": "https://www.convorally.com/#organization" },
+      "publisher": { "@id": "https://www.convorally.com/#organization" },
+      "about": {
+        "@type": "Legislation",
+        "name": "Georgia SB 406 — Property Owners' Bill of Rights Act",
+        "legislationIdentifier": "Georgia SB 406 (2025–2026 Session)",
+        "legislationJurisdiction": { "@type": "AdministrativeArea", "name": "Georgia, United States" },
+        "legislationDate": "2026-05-12",
+        "legislationDateVersion": "2026-05-12"
+      },
+      "mentions": [
+        {
+          "@type": "Legislation",
+          "name": "Georgia Senate Bill 406 — 2025–2026 Regular Session",
+          "legislationIdentifier": "SB 406"
+        },
+        {
+          "@type": "GovernmentOrganization",
+          "name": "Georgia Secretary of State",
+          "url": "https://sos.ga.gov/"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "ConvoRally", "item": "https://www.convorally.com/" },
+        { "@type": "ListItem", "position": 2, "name": "HOAs & Property Mgmt", "item": "https://www.convorally.com/hoa" },
+        { "@type": "ListItem", "position": 3, "name": "Georgia SB 406" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
     {
       "@type": "Question",
       "name": "What is Georgia SB 406?",
@@ -129,6 +181,8 @@
         "@type": "Answer",
         "text": "Yes, but the compliance burden falls more heavily on self-managed boards because there is no management company maintaining the back office. ConvoRally is designed for both: a self-managed HOA gets a system of record without hiring a full management company, while a managed community gets a single canonical record across the board, the manager, and vendors."
       }
+    }
+  ]
     }
   ]
 }

@@ -33,6 +33,11 @@
   </div>
 </nav>
 
+<!-- Primary content landmark — wraps everything between the nav and the footer.
+     Helps assistive tech jump straight to content, and gives crawlers
+     (including AI bots) an explicit signal for the page's main content region. -->
+<main>
+
 <!-- ============================ HERO ============================ -->
 <section class="hero">
   <div class="wrap">
@@ -726,11 +731,13 @@
           <li><strong>All other sections</strong> take effect <strong>January 1, 2027</strong>. That includes registration with the Secretary of State, the new foreclosure threshold, the 90-day foreclosure notice, the ten-year record retention, the payment-application order, and the State Board for Review of Complaints.</li>
         </ul>
         <p>Practically, Georgia HOA boards and property managers have through the end of 2026 to put records, notice procedures, registration filings, and an audit trail in place.</p>
+        <span class="ref">SB 406 &middot; §7 effective 2026-07-01 &middot; remainder 2027-01-01</span>
       </article>
 
       <article class="faq-item" id="q3">
         <h3>03 &middot; Who does Georgia SB 406 apply to — HOAs, POAs, or condos?</h3>
         <p>All three. SB 406 applies to every Georgia community association: homeowners associations (HOAs), property owners' associations (POAs), and condominium associations. The law effectively ends the historical distinction between HOAs and POAs by extending parallel owner-protection rules to both. It applies whether the community is self-managed or professionally managed.</p>
+        <span class="ref">SB 406 &middot; applies to HOAs, POAs &amp; condominium associations</span>
       </article>
     </div>
 
@@ -742,6 +749,7 @@
         <h3>04 &middot; Does my HOA have to register with the Georgia Secretary of State?</h3>
         <p>If you want to retain enforcement authority, yes. SB 406 creates a mandatory registration system. Associations must file annual registration documents with the Georgia Secretary of State, including governing documents and financial information. The published fee is <strong>$100 per year</strong>, and registration must be renewed annually.</p>
         <p>An association can choose not to register and operate as a "nonregistered owners' association." But that election comes with real limitations — see Question 5.</p>
+        <span class="ref">SB 406 &middot; Georgia Secretary of State &middot; $100/yr annual filing</span>
       </article>
 
       <article class="faq-item" id="q5">
@@ -754,6 +762,7 @@
           <li>Initiate foreclosure proceedings</li>
         </ul>
         <p>It can still collect regular assessments as ordinary contract debts, but the enforcement levers boards rely on day-to-day are gone. For nearly every functioning HOA in Georgia, registration is the only practical option.</p>
+        <span class="ref">SB 406 &middot; nonregistered associations lose fine, lien &amp; foreclosure authority</span>
       </article>
 
       <article class="faq-item" id="q6">
@@ -764,6 +773,7 @@
           <li>The foreclosure notice period is lengthened to <strong>90 days</strong>, and the notice must state that paying within that window eliminates the right to foreclose.</li>
         </ul>
         <p>The combined effect is to slow the foreclosure process down and force associations to maintain a clean ledger showing which arrears are actual assessments and which are fines, fees, or attorney's costs.</p>
+        <span class="ref">SB 406 &middot; $4,000 foreclosure floor &middot; 90-day notice &middot; assessments only</span>
       </article>
     </div>
 
@@ -775,24 +785,28 @@
         <h3>07 &middot; How long must HOAs keep records under SB 406?</h3>
         <p>Registered associations must retain records for <strong>at least ten years</strong>. The retention requirement explicitly includes electronic records. Covered records include governing documents, financial records, assessments, fines and fees, liens, foreclosures, board votes, and homeowner notices. Those records are subject to reasonable examination by the Secretary of State when deemed in the public interest or for protection of the public.</p>
         <p>The practical implication is that you can't rely on a departing board member's inbox or a binder in someone's garage. The record needs to be electronic, indexed, and durable.</p>
+        <span class="ref">SB 406 &middot; 10-year retention &middot; electronic records counted</span>
       </article>
 
       <article class="faq-item" id="q8">
         <h3>08 &middot; What notice does an HOA have to give before issuing a fine?</h3>
         <p>Before any enforcement action, the association must provide a <strong>written notice that specifically cites the provision</strong> of the governing documents the homeowner allegedly violated, and the notice must give the homeowner a <strong>cure period</strong> during which no fines accrue.</p>
         <p>A generic "rule violation" letter no longer satisfies the requirement. The letter has to identify the exact provision (for example, "CC&amp;R §4.3(a)"), and the cure clock has to be on the record. After the cure period expires without resolution, fines can begin accruing.</p>
+        <span class="ref">SB 406 &middot; written notice + specific provision cited + cure period required</span>
       </article>
 
       <article class="faq-item" id="q9">
         <h3>09 &middot; How must HOAs apply homeowner payments under SB 406?</h3>
         <p>Payments from owners must be applied to <strong>regular assessments first</strong>, before fines, fees, or other charges. This prevents the common practice of applying payments to fines so the homeowner stays technically delinquent on dues — and it keeps fines and fees out of the $4,000 foreclosure threshold.</p>
         <p>For every payment, in every account, the ledger has to show that the assessment was retired before any other charge. ConvoRally enforces the order as the default in the ledger view and stores the corresponding entry as part of the ten-year record.</p>
+        <span class="ref">SB 406 &middot; payment order: assessments &rarr; late fees &rarr; fines &rarr; legal</span>
       </article>
 
       <article class="faq-item" id="q10">
         <h3>10 &middot; What is the State Board for Review of Complaints?</h3>
         <p>SB 406 creates a new body — the <strong>State Board for Review of Complaints Regarding Property Owners' Associations</strong> — that reviews homeowner complaints filed with the Georgia Secretary of State. Owners can file complaints; the Secretary of State and the Board can investigate, hold hearings, and reach binding outcomes.</p>
         <p>The Secretary of State has the power to <strong>deny, suspend, or revoke an association's registration</strong>, and to limit an association's ability to impose fines, fees, liens, or foreclosures. The Board functions as the appeals layer above that authority.</p>
+        <span class="ref">SB 406 &middot; State Board for Review of Complaints &middot; SecState oversight</span>
       </article>
     </div>
 
@@ -815,6 +829,7 @@
       <article class="faq-item" id="q12">
         <h3>12 &middot; What does SB 406 require for board elections?</h3>
         <p>Registered associations must hold <strong>annual board elections</strong> with formal procedures for contesting results, <strong>electronic ballot record-keeping</strong>, and <strong>filing of outcomes with the state</strong>. The full election record — candidates, ballots cast, results, and any contested-result documentation — is part of the records the Secretary of State can examine and that the association must retain for ten years.</p>
+        <span class="ref">SB 406 &middot; annual elections &middot; electronic ballots filed with state</span>
       </article>
     </div>
 
@@ -865,6 +880,47 @@
   </div>
 </section>
 
+<!-- ============================ SOURCES / AUTHORITY (AEO) ============================
+     Links to primary sources for the legislative claims on this page. AI search engines
+     and "answer engines" preferentially cite content that itself cites authority — having
+     the source-of-truth links here both serves the reader and reinforces our credibility
+     signal in LLM training and retrieval.
+================================================================================== -->
+<section class="sources" aria-labelledby="sources-heading">
+  <div class="wrap-tight">
+    <div class="head">
+      <span class="lbl">References</span>
+      <h2 id="sources-heading">Sources for the legislative claims on this page</h2>
+    </div>
+    <ul>
+      <li>
+        <span class="k">Bill text</span>
+        Georgia Senate Bill 406, 2025–2026 Regular Session — Property Owners' Bill of Rights Act.
+        <a href="https://www.legis.ga.gov/legislation/72253" rel="noopener" target="_blank">legis.ga.gov/legislation/72253</a>
+      </li>
+      <li>
+        <span class="k">Signing</span>
+        Signed by Governor Brian Kemp on May 12, 2026 after passing the Senate 51–0 and the House 155–10.
+      </li>
+      <li>
+        <span class="k">Effective dates</span>
+        Section 7 (attorney's fees) takes effect <strong>July 1, 2026</strong>. All other provisions take effect <strong>January 1, 2027</strong>.
+      </li>
+      <li>
+        <span class="k">Enforcement &amp; registration</span>
+        Georgia Secretary of State — registration, complaint review, and oversight. <a href="https://sos.ga.gov/" rel="noopener" target="_blank">sos.ga.gov</a>
+      </li>
+      <li>
+        <span class="k">Underlying code</span>
+        Amends and supplements provisions in the Official Code of Georgia Annotated (O.C.G.A.) Title 44 — Property, including the Georgia Property Owners' Association Act.
+      </li>
+    </ul>
+    <p class="note">
+      This page summarizes publicly available bill text and analyses. It is provided for informational purposes only and is not legal advice. Confirm specific applicability with qualified Georgia counsel before relying on it for compliance decisions.
+    </p>
+  </div>
+</section>
+
 <!-- ============================ DARK CTA ============================ -->
 <section class="cta-dark">
   <div class="wrap-tight" style="position:relative;z-index:1;">
@@ -877,6 +933,8 @@
     <span class="founders-badge"><span style="width:8px;height:8px;border-radius:50%;background:linear-gradient(135deg,var(--cr-yellow),var(--cr-red));"></span> First <strong>100 qualifying Georgia HOAs</strong> get Founding 100 status</span>
   </div>
 </section>
+
+</main>
 
 <!-- ============================ FOOTER (matches www.convorally.com exactly) ============================ -->
 <footer class="site-footer">

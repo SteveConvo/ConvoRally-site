@@ -827,3 +827,15 @@ body { padding-top: 62px; }
   .nav-links a:not(.btn) { display: none; }
   .story { padding: 28px; }
 }
+
+/* ---------- Sources / authority signals (AEO) ---------- */
+.sources { padding: 56px 0 72px; border-top: 1px solid var(--line-2); background: var(--cream); }
+.sources .head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 18px; }
+.sources .head .lbl { font-family: var(--mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted-2); font-weight: 600; }
+.sources h2 { font-size: clamp(22px, 2.8vw, 28px); margin: 0; line-height: 1.2; }
+.sources ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr; gap: 10px; }
+.sources li { padding: 14px 16px; background: var(--paper); border: 1px solid var(--line-2); border-radius: 12px; font-size: 14.5px; line-height: 1.55; color: var(--ink-2); }
+.sources li .k { display: block; font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted-2); margin-bottom: 4px; }
+.sources li a { color: var(--cr-blue-dk); text-decoration: underline; text-underline-offset: 3px; }
+.sources li a:hover { color: var(--ink); }
+.sources .note { margin-top: 16px; font-size: 12px; color: var(--muted-2); line-height: 1.55; max-width: 70ch; }
