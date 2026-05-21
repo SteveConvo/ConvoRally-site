@@ -3,9 +3,8 @@ import path from "node:path";
 import Script from "next/script";
 
 const PAGE_URL = "https://www.convorally.com/hoa";
-// Per-page OG image — conventional /og/<route>.jpg location.
-// TODO: drop an actual 1200×630+ JPG at public/og/hoa.jpg; until then, OG
-// previews will fall back to the site-level image from the root layout.
+// Per-page OG image — 2400×1260 (2x retina, 1.905:1 OG/Twitter aspect).
+// Lives at /public/og/hoa.jpg following the /og/<route>.jpg convention.
 const OG_IMAGE = "https://www.convorally.com/og/hoa.jpg";
 
 export const metadata = {
@@ -33,6 +32,9 @@ export const metadata = {
     images: [
       {
         url: OG_IMAGE,
+        type: "image/jpeg",
+        width: 2400,
+        height: 1260,
         alt: "ConvoRally for HOAs — one searchable record for every board decision, vendor message, and warranty.",
       },
     ],
@@ -42,7 +44,12 @@ export const metadata = {
     title: "ConvoRally for HOAs & Property Managers",
     description:
       "One searchable record for every board decision, vendor message, and warranty — surviving every board turnover.",
-    images: [{ url: OG_IMAGE }],
+    images: [
+      {
+        url: OG_IMAGE,
+        alt: "ConvoRally for HOAs — one searchable record for every board decision, vendor message, and warranty.",
+      },
+    ],
   },
 };
 
