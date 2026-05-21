@@ -1,0 +1,29 @@
+# ConvoRally
+
+> Trust infrastructure for multi-party projects — keeps conversations, approvals, changes, and proof in one searchable record so nobody can say "that's not what we agreed to."
+
+ConvoRally is a system of record for projects with multiple stakeholders — boards, vendors, owners, contractors, managers. Email, texts, decisions, files, and warranties all live in one searchable record tied to the work, so history survives team turnover and "I think it was in an email" stops working.
+
+The company was founded by Steve Batts after 26 years in construction, built from the real-world pain of projects where the record was unclear.
+
+## Product
+
+- [Homepage](https://www.convorally.com/): ConvoRally overview — what it does, who it's for, and how it works at a glance.
+- [How It Works](https://www.convorally.com/how-it-works): Keep the conversation, work, approvals, and proof connected from start to finish.
+- [Why ConvoRally Exists](https://www.convorally.com/why): The origin story — built from 26 years of construction-industry pain, not theory.
+
+## Use cases
+
+- [HOAs & Property Managers](https://www.convorally.com/hoa): One searchable record for HOA boards and property managers — every vendor message, board vote, warranty, and decision survives board turnover. Includes a 5-Q FAQ on board turnover, vendor accounts, warranty tracking, and Georgia SB 406 compliance.
+- [Georgia SB 406 — Property Owners' Bill of Rights](https://www.convorally.com/sb406): Plain-English explainer of Georgia SB 406 (signed May 12, 2026; effective Jan 1, 2027). 16-question FAQ covering registration with the Secretary of State, the $4,000 foreclosure threshold, 10-year record retention, notice + cure-period requirements, payment application order, the State Board for Review of Complaints, and Section 7 attorney's fees. ConvoRally produces the audit pack the law requires.
+- [Property Management](https://www.convorally.com/property-management): Keep owners, tenants, vendors, and managers on the same page with one clear, searchable record.
+- [Building Forensics](https://www.convorally.com/building-forensics): Keep expert communication, findings, and documentation tied to the real issue.
+- [Disaster Recovery](https://www.convorally.com/disaster-recovery): Coordinate teams, volunteers, vendors, and approvals when speed and documentation both matter.
+- [Contractors & Remodelers](https://www.convorally.com/remodeling): Keep communication, approvals, changes, and proof tied to the job. Stay aligned with customers, subs, and vendors.
+- [Startups & Investors](https://www.convorally.com/startups): Multi-party projects fail because context disappears. ConvoRally records the state transitions that matter.
+
+## Get started
+
+- [Book a Demo](https://www.convorally.com/demo): A 15-minute walkthrough — bring a real issue your team is dealing with.
+- [Get Early Access](https://www.convorally.com/early-access): Founding 100 program for early customers. First 100 qualifying account holders receive Founding 100 status.
+- [Community](https://www.convorally.com/community): Help choose the first ConvoRally shirts. Vote on designs.
