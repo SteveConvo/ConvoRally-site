@@ -6,6 +6,12 @@ const SITE_URL = "https://www.convorally.com";
 // Top-level marketing routes. Add new pages here when they ship.
 // Homepage stays at priority 1.0; everything else 0.8 (standard for top-level
 // site sections). lastModified uses build time — fine for static marketing.
+//
+// Intentionally excluded from the sitemap:
+//   /archive/*   — preserved prior versions of pages, kept for internal
+//                  side-by-side review. Each archived page also carries
+//                  `robots: { index: false }` in its layout metadata as
+//                  belt-and-suspenders against accidental indexing.
 const routes = [
   { path: "/", priority: 1.0 },
   { path: "/how-it-works", priority: 0.8 },
