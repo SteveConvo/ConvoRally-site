@@ -2,6 +2,7 @@ import "./globals.css";
 import Script from "next/script";
 
 const GA_MEASUREMENT_ID = "G-S7SKE5CL8T";
+const GOOGLE_ADS_ID = "AW-18182281598";
 
 export const metadata = {
   title: "ConvoRally — Trust Infrastructure for Multi-Party Projects",
@@ -33,7 +34,7 @@ export default function RootLayout({ children }) {
       </head>
       <body>
         {children}
-        {/* Google Analytics (gtag.js) */}
+        {/* Google tag (gtag.js) — GA4 + Google Ads */}
         <Script
           src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}
           strategy="afterInteractive"
@@ -44,6 +45,7 @@ export default function RootLayout({ children }) {
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
             gtag('config', '${GA_MEASUREMENT_ID}');
+            gtag('config', '${GOOGLE_ADS_ID}');
           `}
         </Script>
       </body>
