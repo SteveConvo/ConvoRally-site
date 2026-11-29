@@ -17,13 +17,11 @@ const routes = [
   { path: "/how-it-works", priority: 0.8 },
   { path: "/why", priority: 0.8 },
   { path: "/demo", priority: 0.8 },
-  { path: "/early-access", priority: 0.8 },
   { path: "/hoa", priority: 0.8 },
   { path: "/sb406", priority: 0.8 },
   { path: "/property-management", priority: 0.8 },
   { path: "/building-forensics", priority: 0.8 },
   { path: "/disaster-recovery", priority: 0.8 },
-  { path: "/remodeling", priority: 0.8 },
   { path: "/startups", priority: 0.8 },
   { path: "/community", priority: 0.8 },
 ];

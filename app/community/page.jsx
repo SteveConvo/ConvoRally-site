@@ -365,7 +365,7 @@ export default function CommunityPage() {
       <section style={{ background: navy, color: "#fff", padding: "60px 24px", textAlign: "center" }}>
         <FadeIn>
           <p style={{ fontFamily: "'Instrument Serif', Georgia, serif", fontSize: "clamp(20px, 3vw, 28px)", fontStyle: "italic", marginBottom: 20 }}>
-            If it{"'"}s not in ConvoRally, it didn{"'"}t happen.
+            If it{"'"}s not written, it{"'"}s not real.
           </p>
           <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap" }}>
             <a href="#founding" style={{ background: "#fff", color: navy, padding: "12px 24px", borderRadius: 8, fontSize: 14, fontWeight: 600, textDecoration: "none" }}>Join the Founding 100</a>

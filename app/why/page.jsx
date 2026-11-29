@@ -41,7 +41,7 @@ export default function WhyPage() {
         <FadeIn>
           <p style={{ fontSize: 13, fontWeight: 600, color: red, letterSpacing: "0.1em", textTransform: "uppercase", marginBottom: 20 }}>This was not built from theory.</p>
           <p style={{ fontSize: 17, color: ink, lineHeight: 1.75, marginBottom: 20 }}>
-            After 26 years in construction and high-stakes project work, Steve Batts kept seeing the same pattern: the problem was often not bad intent. The problem was that communication, approvals, changes, and proof were scattered across too many places.
+            As a licensed contractor since 1998, Steve Batts kept seeing the same pattern: the problem was often not bad intent. The problem was that communication, approvals, changes, and proof were scattered across too many places.
           </p>
           <p style={{ fontSize: 17, color: ink, lineHeight: 1.75, marginBottom: 20 }}>
             When pressure hit, people had to rely on memory, missing texts, buried emails, partial notes, or incomplete records.
@@ -84,17 +84,17 @@ export default function WhyPage() {
             Want to see if ConvoRally fits your workflow?
           </h2>
           <p style={{ fontSize: 16, color: "rgba(255,255,255,0.65)", maxWidth: 400, margin: "0 auto 24px" }}>
-            Book a walkthrough or join the Founding 100 to help shape what we build next.
+            Start with two free projects, or join the Founding 25 and help shape what we build next.
           </p>
           <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap" }}>
             <a href="/demo" style={{ background: "#fff", color: navy, padding: "13px 28px", borderRadius: 10, fontSize: 15, fontWeight: 600, textDecoration: "none" }}>Book a Demo</a>
-            <a href="/#waitlist" style={{ background: "transparent", color: "#fff", padding: "13px 28px", borderRadius: 10, fontSize: 15, fontWeight: 500, textDecoration: "none", border: "1.5px solid rgba(255,255,255,0.2)" }}>Join Early Access</a>
+            <a href="/#join" style={{ background: "transparent", color: "#fff", padding: "13px 28px", borderRadius: 10, fontSize: 15, fontWeight: 500, textDecoration: "none", border: "1.5px solid rgba(255,255,255,0.2)" }}>Join the Founding 25</a>
           </div>
         </FadeIn>
       </section>
 
       <footer style={{ padding: "40px 24px", textAlign: "center" }}>
-        <p style={{ fontFamily: "'Instrument Serif', Georgia, serif", fontSize: 18, fontStyle: "italic", color: ink, marginBottom: 16 }}>If it{"'"}s not in ConvoRally, it didn{"'"}t happen.</p>
+        <p style={{ fontFamily: "'Instrument Serif', Georgia, serif", fontSize: 18, fontStyle: "italic", color: ink, marginBottom: 16 }}>If it{"'"}s not written, it{"'"}s not real.</p>
         <a href="/" style={{ fontSize: 13, color: soft, textDecoration: "none" }}>{"\u2190"} Back to ConvoRally.com</a>
       </footer>
     </div>

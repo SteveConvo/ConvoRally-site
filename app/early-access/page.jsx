@@ -72,7 +72,7 @@ export default function EarlyAccessPage(){
       </section>
 
       <footer style={{padding:"40px 24px",textAlign:"center"}}>
-        <p style={{fontFamily:"'Instrument Serif', Georgia, serif",fontSize:18,fontStyle:"italic",color:ink,marginBottom:16}}>If it{"'"}s not in ConvoRally, it didn{"'"}t happen.</p>
+        <p style={{fontFamily:"'Instrument Serif', Georgia, serif",fontSize:18,fontStyle:"italic",color:ink,marginBottom:16}}>If it{"'"}s not written, it{"'"}s not real.</p>
         <a href="/" style={{fontSize:13,color:soft,textDecoration:"none"}}>{"\u2190"} Back to ConvoRally.com</a>
       </footer>
     </div>

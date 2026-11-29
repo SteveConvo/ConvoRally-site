@@ -5,23 +5,25 @@ const GA_MEASUREMENT_ID = "G-S7SKE5CL8T";
 const GOOGLE_ADS_ID = "AW-18182281598";
 
 export const metadata = {
-  title: "ConvoRally — Trust Infrastructure for Multi-Party Projects",
-  description: "ConvoRally keeps conversations, approvals, changes, and payments in one place — so nobody can say that's not what we agreed to.",
+  title: "ConvoRally — Change Orders in Writing for Remodelers and Contractors",
+  description: "Every change on the job gets written down, priced, and approved by your customer before the work moves on. Built by a licensed contractor. First 2 projects free.",
   icons: { 
     icon: "/favicon.ico",
     apple: "/apple-touch-icon.png",
   },
   openGraph: {
     title: "ConvoRally — If it's not written, it's not real.",
-    description: "ConvoRally keeps conversations, approvals, changes, and payments in one place. Trust infrastructure for multi-party projects.",
+    description: "Change orders for remodelers, contractors, and the trades. Written down, priced, and approved before the work moves on.",
     url: "https://convorally.com",
     siteName: "ConvoRally",
     type: "website",
+    images: [{ url: "/og/home.png", width: 1200, height: 630, alt: "ConvoRally: If it's not written, it's not real." }],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "ConvoRally — If it's not written, it's not real.",
-    description: "Trust infrastructure for multi-party projects.",
+    description: "Change orders for remodelers, contractors, and the trades.",
+    images: ["/og/home.png"],
   },
   metadataBase: new URL("https://convorally.com"),
 };

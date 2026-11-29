@@ -33,7 +33,7 @@ export default function HowItWorksPage() {
             How ConvoRally works.
           </h1>
           <p style={{ fontSize: 19, color: mid, lineHeight: 1.65, maxWidth: 520, margin: "0 auto" }}>
-            Keep the conversation, work, approvals, and proof connected from start to finish.
+            From the first conversation to the final invoice, every change gets written down and approved before the work moves on.
           </p>
         </FadeIn>
       </section>
@@ -42,7 +42,7 @@ export default function HowItWorksPage() {
       <section style={{ padding: "30px 24px 60px", maxWidth: 640, margin: "0 auto" }}>
         <FadeIn>
           <p style={{ fontSize: 17, color: ink, lineHeight: 1.75 }}>
-            ConvoRally helps teams stay organized around what was discussed, what changed, what was approved, and what happened next — all in one usable record. Here{"'"}s the flow.
+            ConvoRally keeps you, your customer, and your subs working from the same record: what was discussed, what changed, what was approved, and what happened next. Here{"'"}s the flow.
           </p>
         </FadeIn>
       </section>
@@ -67,7 +67,7 @@ export default function HowItWorksPage() {
         {
           num: "04", color: "#16a34a", bg: "#ECEAE5",
           title: "Keep proof tied to what happened.",
-          body: "Photos, files, notes, and completion details stay connected to the work so people can review what happened without trying to reconstruct it later. Work gets proven, not just claimed. Payment ties to verified progress. Everyone can see what was agreed to, what was completed, and what is owed.",
+          body: "Photos, files, notes, and completion details stay connected to the work so people can review what happened without trying to reconstruct it later. Work gets proven, not just claimed. When it's time to bill, everyone can see what was agreed to and what was completed.",
         },
       ].map((step, i) => (
         <section key={i} style={{ padding: "60px 24px", background: step.bg }}>
@@ -143,13 +143,13 @@ export default function HowItWorksPage() {
           </p>
           <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap" }}>
             <a href="/demo" style={{ background: "#fff", color: navy, padding: "13px 28px", borderRadius: 10, fontSize: 15, fontWeight: 600, textDecoration: "none" }}>Book a Demo</a>
-            <a href="/#waitlist" style={{ background: "transparent", color: "#fff", padding: "13px 28px", borderRadius: 10, fontSize: 15, fontWeight: 500, textDecoration: "none", border: "1.5px solid rgba(255,255,255,0.2)" }}>Join Early Access</a>
+            <a href="/#join" style={{ background: "transparent", color: "#fff", padding: "13px 28px", borderRadius: 10, fontSize: 15, fontWeight: 500, textDecoration: "none", border: "1.5px solid rgba(255,255,255,0.2)" }}>Start with 2 free projects</a>
           </div>
         </FadeIn>
       </section>
 
       <footer style={{ padding: "40px 24px", textAlign: "center" }}>
-        <p style={{ fontFamily: "'Instrument Serif', Georgia, serif", fontSize: 18, fontStyle: "italic", color: ink, marginBottom: 16 }}>If it{"'"}s not in ConvoRally, it didn{"'"}t happen.</p>
+        <p style={{ fontFamily: "'Instrument Serif', Georgia, serif", fontSize: 18, fontStyle: "italic", color: ink, marginBottom: 16 }}>If it{"'"}s not written, it{"'"}s not real.</p>
         <a href="/" style={{ fontSize: 13, color: soft, textDecoration: "none" }}>{"\u2190"} Back to ConvoRally.com</a>
       </footer>
     </div>

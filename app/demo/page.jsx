@@ -62,14 +62,12 @@ export default function DemoPage() {
               <input type="email" placeholder="Email" value={form.email} onChange={update("email")} style={inputStyle} />
               <input type="text" placeholder="Company (optional)" value={form.company} onChange={update("company")} style={inputStyle} />
               <select value={form.industry} onChange={update("industry")} style={{ ...inputStyle, color: form.industry ? ink : soft }}>
-                <option value="">Your industry</option>
-                <option value="construction">Construction & Trades</option>
-                <option value="property-mgmt">Property Management</option>
-                <option value="hoa">HOA Management</option>
-                <option value="forensics">Building Forensics</option>
-                <option value="disaster">Disaster Recovery</option>
-                <option value="startup">Startups & Tech</option>
-                <option value="other">Other</option>
+                <option value="">What kind of work do you do?</option>
+                <option value="remodeling">Remodeling</option>
+                <option value="general-contracting">General contracting</option>
+                <option value="repair-handyman">Repair or handyman</option>
+                <option value="trade-sub">Trade sub (plumbing, electrical, HVAC, etc.)</option>
+                <option value="other">Something else</option>
               </select>
               <textarea placeholder="What's your biggest communication or record-keeping pain point right now?" value={form.pain} onChange={update("pain")} rows={3} style={{ ...inputStyle, resize: "vertical" }} />
               <input type="tel" placeholder="Phone (optional)" value={form.phone} onChange={update("phone")} style={inputStyle} />
@@ -81,7 +79,7 @@ export default function DemoPage() {
               }}>Book My Demo</button>
             </div>
             <p style={{ fontSize: 13, color: soft, marginTop: 16, textAlign: "center" }}>
-              Not ready for a demo? <a href="/#waitlist" style={{ color: teal, textDecoration: "none", fontWeight: 500 }}>Join early access instead.</a>
+              Not ready for a demo? <a href="/#join" style={{ color: teal, textDecoration: "none", fontWeight: 500 }}>Start with 2 free projects instead.</a>
             </p>
           </div>
         )}
@@ -97,12 +95,12 @@ export default function DemoPage() {
           ))}
         </div>
         <div style={{ marginTop: 28, padding: "16px 20px", background: "#FFFFFF", border: "1px solid #E2DFDA", borderRadius: 10, textAlign: "center" }}>
-          <p style={{ fontSize: 13, color: "#A8A29E", lineHeight: 1.6 }}>The first 100 qualifying account holders will receive Founding 100 status, with access to a private member community, direct feedback channels, and early member perks.</p>
+          <p style={{ fontSize: 13, color: "#A8A29E", lineHeight: 1.6 }}>The first 25 contractors who sign up get founder pricing, locked in, and a one-on-one setup call with Steve.</p>
         </div>
       </section>
 
       <footer style={{ padding: "40px 24px", textAlign: "center" }}>
-        <p style={{ fontFamily: "'Instrument Serif', Georgia, serif", fontSize: 18, fontStyle: "italic", color: ink, marginBottom: 16 }}>If it{"'"}s not in ConvoRally, it didn{"'"}t happen.</p>
+        <p style={{ fontFamily: "'Instrument Serif', Georgia, serif", fontSize: 18, fontStyle: "italic", color: ink, marginBottom: 16 }}>If it{"'"}s not written, it{"'"}s not real.</p>
         <a href="/" style={{ fontSize: 13, color: soft, textDecoration: "none" }}>{"\u2190"} Back to ConvoRally.com</a>
       </footer>
     </div>
