@@ -73,14 +73,18 @@ export default function HowItWorksPage() {
       <style>{`
         a:focus-visible{outline:2px solid ${teal};outline-offset:2px}
         .cr-group{display:grid;grid-template-columns:0.9fr 1.1fr;gap:48px}
-        @media (max-width:860px){.cr-group{grid-template-columns:1fr;gap:20px}.cr-nav{padding:12px 20px!important}.cr-hide{display:none}}
+        @media (max-width:860px){.cr-group{grid-template-columns:1fr;gap:20px}.cr-nav{padding:12px 20px 0!important}.cr-hlinks{order:3;width:100%;gap:26px!important;padding:2px 0 12px}}
         @media (prefers-reduced-motion:reduce){.cr-fade{opacity:1!important;transform:none!important;transition:none!important}}
       `}</style>
 
-      <nav className="cr-nav" style={{ padding: "12px 40px", display: "flex", justifyContent: "space-between", alignItems: "center", borderBottom: `1px solid ${border}` }}>
+      <nav className="cr-nav" style={{ padding: "12px 40px", display: "flex", flexWrap: "wrap", gap: 12, justifyContent: "space-between", alignItems: "center", borderBottom: `1px solid ${border}` }}>
         <a href="/" style={{ display: "flex", alignItems: "center", gap: 12, textDecoration: "none" }}><img src={LOGO_SRC} alt="ConvoRally" style={{ width: 36, height: 36, objectFit: "contain" }} /><span style={{ fontFamily: serif, fontSize: 21, color: ink }}>ConvoRally</span></a>
-        <div style={{ display: "flex", gap: 24, alignItems: "center" }}>
-          <a className="cr-hide" href="/#pricing" style={{ color: mid, textDecoration: "none", fontSize: 14, fontWeight: 500 }}>Pricing</a>
+        <div className="cr-hlinks" style={{ display: "flex", gap: 24, alignItems: "center" }}>
+          <a href="/" style={{ color: ink, textDecoration: "none", fontSize: 15, fontWeight: 600 }}>Home</a>
+          <a href="/#pricing" style={{ color: ink, textDecoration: "none", fontSize: 15, fontWeight: 600 }}>Pricing</a>
+          <a href="/#how" style={{ color: ink, textDecoration: "none", fontSize: 15, fontWeight: 600 }}>How it works</a>
+        </div>
+        <div style={{ display: "flex", alignItems: "center" }}>
           <a href="/#join" style={{ background: navy, color: "#fff", padding: "9px 20px", borderRadius: 8, fontSize: 14, fontWeight: 600, textDecoration: "none" }}>Start free</a>
         </div>
       </nav>

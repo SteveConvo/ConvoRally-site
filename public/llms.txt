@@ -17,7 +17,7 @@ The company was founded by Steve Batts, a licensed contractor since 1998 and own
 - Free: 2 active projects, no card needed.
 - Quick: $49/month. Unlimited projects; quick estimates, change orders, invoices, job chat; card and ACH payments.
 - Full: $149/month. Adds smart contracts, phased workflows from task cards, sub and vendor management, crew hours by task, templates, Google Calendar scheduling, and card/ACH/check invoicing.
-- Founding 25: the Full plan for $99/month, locked in for life, for the first 25 contractors.
+- Founding 25: the first 25 contractors lock in Quick at $29/month or Full at $99/month for as long as the account stays active. Founders on Full get every new feature added to the Full plan at no extra cost.
 
 ## Get started
 

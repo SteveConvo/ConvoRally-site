@@ -55,6 +55,9 @@ const plans = [
   { name: "Full", price: "$149", per: "/month", who: "Remodelers and GCs running subs and vendors", items: ["Everything in Quick", "Change orders inside the full workflow", "Smart contracts", "Workflows and phases built from task cards", "Sub and vendor management, crew hours by task", "Estimate templates and forms", "Scheduling synced with Google Calendar", "Invoicing by card, ACH, or check"] },
 ];
 
+const navTabs = [{ label: "The problem", href: "#problem" }, { label: "How it works", href: "#how" }, { label: "Features", href: "/how-it-works" }, { label: "Pricing", href: "#pricing" }];
+const mobileTabs = [{ label: "Pricing", href: "#pricing" }, { label: "How it works", href: "#how" }, { label: "Features", href: "/how-it-works" }];
+
 const trades = [
   { title: "Remodelers", desc: "Kitchens, baths, additions, sunrooms: the jobs where one change leads to three more." },
   { title: "General contractors", desc: "Keep homeowners, designers, engineers, and subs working from the same approved scope." },
@@ -86,17 +89,21 @@ export default function ConvoRallyHome() {
         html{scroll-behavior:smooth}
         a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid ${teal};outline-offset:2px}
         .cr-navlinks{display:flex;gap:28px;align-items:center}
+        .cr-mtabs{display:none}
         .cr-hero{display:grid;grid-template-columns:1.15fr 0.85fr;gap:56px;align-items:center}
-        @media (max-width:860px){.cr-hero{grid-template-columns:1fr;gap:40px}.cr-navlinks a.cr-hide{display:none}.cr-nav{padding:12px 20px!important}}
+        @media (max-width:860px){.cr-hero{grid-template-columns:1fr;gap:40px}.cr-navlinks a.cr-hide{display:none}.cr-nav{padding:12px 20px 0!important;background:rgba(243,242,239,0.97)!important;border-bottom:1px solid ${border}!important}.cr-mtabs{display:flex;width:100%;gap:26px;overflow-x:auto;margin-top:8px;-webkit-overflow-scrolling:touch;scrollbar-width:none}.cr-mtabs::-webkit-scrollbar{display:none}.cr-mtabs a{padding:10px 0 12px;white-space:nowrap}}
         @media (prefers-reduced-motion:reduce){.cr-fade{opacity:1!important;transform:none!important;transition:none!important}html{scroll-behavior:auto}}
       `}</style>
 
       {/* NAV */}
-      <nav className="cr-nav" style={{ position: "fixed", top: 0, left: 0, right: 0, zIndex: 100, padding: "12px 40px", display: "flex", justifyContent: "space-between", alignItems: "center", background: scrollY > 50 ? "rgba(243,242,239,0.95)" : "transparent", backdropFilter: scrollY > 50 ? "blur(20px)" : "none", borderBottom: scrollY > 50 ? `1px solid ${border}` : "1px solid transparent", transition: "all 0.3s" }}>
+      <nav className="cr-nav" style={{ position: "fixed", top: 0, left: 0, right: 0, zIndex: 100, padding: "12px 40px", display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", background: scrollY > 50 ? "rgba(243,242,239,0.95)" : "transparent", backdropFilter: scrollY > 50 ? "blur(20px)" : "none", borderBottom: scrollY > 50 ? `1px solid ${border}` : "1px solid transparent", transition: "all 0.3s" }}>
         <a href="/" style={{ display: "flex", alignItems: "center", gap: 12, textDecoration: "none" }}><img src={LOGO_SRC} alt="ConvoRally" style={{ width: 36, height: 36, objectFit: "contain" }} /><span style={{ fontFamily: serif, fontSize: 21, color: ink }}>ConvoRally</span></a>
         <div className="cr-navlinks">
-          {[{ label: "The problem", href: "#problem" }, { label: "How it works", href: "#how" }, { label: "Pricing", href: "#pricing" }].map((t) => (<a key={t.label} className="cr-hide" href={t.href} style={{ color: mid, textDecoration: "none", fontSize: 14, fontWeight: 500 }}>{t.label}</a>))}
+          {navTabs.map((t) => (<a key={t.label} className="cr-hide" href={t.href} style={{ color: mid, textDecoration: "none", fontSize: 14, fontWeight: 500 }}>{t.label}</a>))}
           <a href="#join" style={{ background: navy, color: "#fff", padding: "9px 20px", borderRadius: 8, fontSize: 14, fontWeight: 600, textDecoration: "none", whiteSpace: "nowrap" }}>Start free</a>
+        </div>
+        <div className="cr-mtabs">
+          {mobileTabs.map((t) => (<a key={t.label} href={t.href} style={{ color: ink, textDecoration: "none", fontSize: 15, fontWeight: 600 }}>{t.label}</a>))}
         </div>
       </nav>
 
@@ -140,7 +147,7 @@ export default function ConvoRallyHome() {
       </section>
 
       {/* THE PROBLEM */}
-      <section id="problem" style={{ padding: "90px 24px", background: cardBg, scrollMarginTop: 60 }}>
+      <section id="problem" style={{ padding: "90px 24px", background: cardBg, scrollMarginTop: 110 }}>
         <div style={{ maxWidth: 1000, margin: "0 auto" }}>
           <FadeIn><div style={{ maxWidth: 640, marginBottom: 48 }}>
             <h2 style={h2}>Jobs don{"’"}t go sideways all at once.</h2>
@@ -196,7 +203,7 @@ export default function ConvoRallyHome() {
       </section>
 
       {/* HOW IT WORKS */}
-      <section id="how" style={{ padding: "90px 24px", background: cardBg, scrollMarginTop: 60 }}>
+      <section id="how" style={{ padding: "90px 24px", background: cardBg, scrollMarginTop: 110 }}>
         <div style={{ maxWidth: 760, margin: "0 auto" }}>
           <FadeIn><h2 style={{ ...h2, marginBottom: 14 }}>How a change order works in ConvoRally</h2>
             <p style={{ fontSize: 17, color: mid, lineHeight: 1.7, marginBottom: 40 }}>Fast enough to do on the jobsite, before the work moves on. That{"’"}s the whole point.</p></FadeIn>
@@ -272,7 +279,7 @@ export default function ConvoRallyHome() {
       </section>
 
       {/* PRICING / FOUNDING 25 */}
-      <section id="pricing" style={{ padding: "90px 24px", scrollMarginTop: 60 }}>
+      <section id="pricing" style={{ padding: "90px 24px", scrollMarginTop: 110 }}>
         <div style={{ maxWidth: 1080, margin: "0 auto" }}>
           <FadeIn><h2 style={{ ...h2, marginBottom: 14 }}>It{"\u2019"}s not project management. It{"\u2019"}s proof.</h2>
             <p style={{ fontSize: 17, color: mid, lineHeight: 1.7, maxWidth: 620, marginBottom: 40 }}>One unbilled change costs more than a year of ConvoRally. Start free on two real jobs. Upgrade when it{"\u2019"}s earned it.</p></FadeIn>
@@ -287,19 +294,31 @@ export default function ConvoRallyHome() {
               </div></FadeIn>
             ))}
           </div>
-          <FadeIn><div style={{ background: navy, color: "#fff", borderRadius: 16, padding: "30px 28px", marginTop: 20, display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: 24, alignItems: "center" }}>
-            <div>
-              <h3 style={{ fontFamily: serif, fontSize: 28, fontWeight: 400, marginBottom: 6 }}>Founding 25</h3>
-              <p style={{ fontSize: 15, color: "rgba(255,255,255,0.72)", lineHeight: 1.6 }}>For the first 25 contractors. The Full plan for <strong style={{ color: "#fff" }}>$99/month, locked in for life</strong>, plus a setup call where Steve builds your starter templates with you.</p>
+          <FadeIn><div style={{ background: navy, color: "#fff", borderRadius: 16, padding: "32px 28px", marginTop: 20 }}>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: 28, alignItems: "start" }}>
+              <div>
+                <h3 style={{ fontFamily: serif, fontSize: 30, fontWeight: 400, marginBottom: 8 }}>Founding 25</h3>
+                <p style={{ fontSize: 15, color: "rgba(255,255,255,0.75)", lineHeight: 1.65 }}>The first 25 contractors lock in founder pricing for as long as their account stays active. Start on Quick and move to Full anytime at the founder rate. Every founder gets a setup call where Steve builds your starter templates with you.</p>
+              </div>
+              <div style={{ display: "grid", gap: 12 }}>
+                <div style={{ background: "rgba(255,255,255,0.07)", borderRadius: 12, padding: "16px 18px" }}>
+                  <p style={{ fontSize: 15, fontWeight: 600 }}>Quick <span style={{ fontSize: 26, marginLeft: 6 }}>$29</span><span style={{ color: "rgba(255,255,255,0.6)", fontWeight: 400 }}>/month</span> <span style={{ color: "rgba(255,255,255,0.5)", fontWeight: 400, textDecoration: "line-through", marginLeft: 6 }}>$49</span></p>
+                </div>
+                <div style={{ background: "rgba(255,255,255,0.12)", borderRadius: 12, padding: "16px 18px" }}>
+                  <p style={{ fontSize: 15, fontWeight: 600 }}>Full <span style={{ fontSize: 26, marginLeft: 6 }}>$99</span><span style={{ color: "rgba(255,255,255,0.6)", fontWeight: 400 }}>/month</span> <span style={{ color: "rgba(255,255,255,0.5)", fontWeight: 400, textDecoration: "line-through", marginLeft: 6 }}>$149</span></p>
+                  <p style={{ fontSize: 14, color: "rgba(255,255,255,0.75)", lineHeight: 1.55, marginTop: 6 }}>Plus every new feature we add to the Full plan, at no extra cost.</p>
+                </div>
+                <a href="#join" style={{ display: "block", textAlign: "center", background: "#fff", color: navy, padding: "13px 0", borderRadius: 10, fontSize: 15, fontWeight: 600, textDecoration: "none" }}>Claim a spot</a>
+              </div>
             </div>
-            <div style={{ textAlign: "right" }}><a href="#join" style={{ display: "inline-block", background: "#fff", color: navy, padding: "13px 26px", borderRadius: 10, fontSize: 15, fontWeight: 600, textDecoration: "none" }}>Claim a spot</a></div>
+            <p style={{ fontSize: 12.5, color: "rgba(255,255,255,0.55)", lineHeight: 1.6, marginTop: 22, borderTop: "1px solid rgba(255,255,255,0.12)", paddingTop: 16 }}>Founder pricing ends if the account is canceled. Founders can pause up to 3 months a year without losing their rate. Payment processing fees and third-party usage costs (such as text messages) aren{"\u2019"}t included. Founder plans include generous storage for photos and documents; large video storage and video calling may carry usage fees.</p>
           </div></FadeIn>
-          <FadeIn><p style={{ fontSize: 14, color: mid, textAlign: "center", marginTop: 22 }}>No contract. No card to start. Change plans or cancel any month.</p></FadeIn>
+          <FadeIn><p style={{ fontSize: 14, color: mid, textAlign: "center", marginTop: 22 }}>No contract. No card to start. Change plans or cancel any month. Photos and documents included on every plan; large video storage may carry usage fees.</p></FadeIn>
         </div>
       </section>
 
       {/* SIGNUP */}
-      <section id="join" style={{ padding: "90px 24px", background: cardBg, scrollMarginTop: 60 }}>
+      <section id="join" style={{ padding: "90px 24px", background: cardBg, scrollMarginTop: 110 }}>
         <div style={{ maxWidth: 560, margin: "0 auto" }}>
           <FadeIn><h2 style={{ ...h2, marginBottom: 12 }}>Join the Founding 25.</h2>
             <p style={{ fontSize: 16, color: mid, lineHeight: 1.7, marginBottom: 32 }}>Tell us a little about your business. Steve will reach out personally to get your first project set up.</p></FadeIn>
