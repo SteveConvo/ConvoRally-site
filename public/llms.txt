@@ -9,13 +9,15 @@ The company was founded by Steve Batts, a licensed contractor since 1998 and own
 ## Product
 
 - [Homepage](https://www.convorally.com/): The problem (undocumented changes and lost records), how a change order works, real job stories, pricing, and Founding 25 signup.
-- [How It Works](https://www.convorally.com/how-it-works): From the first conversation to the final invoice.
+- [How It Works](https://www.convorally.com/how-it-works): The quick tools and the full system: records each party keeps, reusable estimates, phased workflows, scheduling, and payment.
 - [Why ConvoRally Exists](https://www.convorally.com/why): The founder's origin story.
 
 ## Pricing
 
-- First 2 projects free, no card needed. Simple per-project pricing after that.
-- Founding 25: the first 25 contractors get founder pricing locked in and a one-on-one setup call.
+- Free: 2 active projects, no card needed.
+- Quick: $49/month. Unlimited projects; quick estimates, change orders, invoices, job chat; card and ACH payments.
+- Full: $149/month. Adds smart contracts, phased workflows from task cards, sub and vendor management, crew hours by task, templates, Google Calendar scheduling, and card/ACH/check invoicing.
+- Founding 25: the Full plan for $99/month, locked in for life, for the first 25 contractors.
 
 ## Get started
 

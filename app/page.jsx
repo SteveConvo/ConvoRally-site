@@ -42,6 +42,19 @@ const stories = [
   { title: "The right dimensions, right when she needed them.", what: "A homeowner was at the hardware store picking out cabinet handles and needed exact cabinet sizes.", how: "The dimensions were already saved in the job record. She pulled them up on her phone.", outcome: "No trip back home. No phone call. No guessing." },
 ];
 
+const powers = [
+  { title: "Everyone keeps their own record", desc: "Every person on the job keeps a copy of what they were part of: what they shared and what was shared with them. Your sub has proof of what they agreed to. So do you." },
+  { title: "Bring people in without opening the whole file", desc: "Add a sub, vendor, or designer to a chat without them seeing what was said before they joined. What they share with you stays with you." },
+  { title: "Estimate once, reuse everywhere", desc: "Build line items and task cards once. Turn them into estimates, templates, and contracts without starting from scratch on every job." },
+  { title: "Run the job in phases", desc: "Your task cards become the phases of the job. Track crew hours by task, manage subs and vendors, and get notified when a schedule changes or work is ready for payment." },
+];
+
+const plans = [
+  { name: "Free", price: "$0", per: "", who: "Try it on real jobs", items: ["2 active projects", "Quick estimates", "Quick invoices", "Job chat", "No card needed"] },
+  { name: "Quick", price: "$49", per: "/month", who: "Repair, handyman, and smaller remodelers", items: ["Unlimited projects", "Quick estimates and quick invoices", "Quick change orders with customer approval (rolling out now)", "Job chat with photos and files", "Get paid by card or ACH"] },
+  { name: "Full", price: "$149", per: "/month", who: "Remodelers and GCs running subs and vendors", items: ["Everything in Quick", "Change orders inside the full workflow", "Smart contracts", "Workflows and phases built from task cards", "Sub and vendor management, crew hours by task", "Estimate templates and forms", "Scheduling synced with Google Calendar", "Invoicing by card, ACH, or check"] },
+];
+
 const trades = [
   { title: "Remodelers", desc: "Kitchens, baths, additions, sunrooms: the jobs where one change leads to three more." },
   { title: "General contractors", desc: "Keep homeowners, designers, engineers, and subs working from the same approved scope." },
@@ -51,7 +64,7 @@ const trades = [
 
 export default function ConvoRallyHome() {
   const [scrollY, setScrollY] = useState(0);
-  const [form, setForm] = useState({ name: "", email: "", business: "", work: "", today: "" });
+  const [form, setForm] = useState({ name: "", email: "", business: "", work: "", plan: "", today: "" });
   const [sent, setSent] = useState(false);
   const [sending, setSending] = useState(false);
   useEffect(() => { const l = document.createElement("link"); l.href = "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap"; l.rel = "stylesheet"; document.head.appendChild(l); const f = () => setScrollY(window.scrollY); window.addEventListener("scroll", f, { passive: true }); return () => window.removeEventListener("scroll", f); }, []);
@@ -215,6 +228,25 @@ export default function ConvoRallyHome() {
         </div>
       </section>
 
+      {/* START SIMPLE */}
+      <section style={{ padding: "90px 24px", background: navy, color: "#fff" }}>
+        <div style={{ maxWidth: 1000, margin: "0 auto" }}>
+          <FadeIn><div style={{ maxWidth: 640, marginBottom: 44 }}>
+            <h2 style={h2}>Start simple. Grow into it.</h2>
+            <p style={{ fontSize: 17, color: "rgba(255,255,255,0.72)", lineHeight: 1.7, marginTop: 16 }}>Most contractors start with quick estimates and change orders. When you{"\u2019"}re ready, the same system runs the whole job.</p>
+          </div></FadeIn>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: 28 }}>
+            {powers.map((p) => (
+              <FadeIn key={p.title}><div style={{ borderTop: `2px solid ${teal}`, paddingTop: 18 }}>
+                <h3 style={{ fontFamily: serif, fontSize: 22, fontWeight: 400, lineHeight: 1.25, marginBottom: 10 }}>{p.title}</h3>
+                <p style={{ fontSize: 14, color: "rgba(255,255,255,0.72)", lineHeight: 1.65 }}>{p.desc}</p>
+              </div></FadeIn>
+            ))}
+          </div>
+          <FadeIn><a href="/how-it-works" style={{ display: "inline-block", marginTop: 40, color: "#fff", fontSize: 15, fontWeight: 600, textDecoration: "none", borderBottom: "1px solid rgba(255,255,255,0.4)", paddingBottom: 2 }}>See everything ConvoRally does {"\u2192"}</a></FadeIn>
+        </div>
+      </section>
+
       {/* WHO IT'S FOR */}
       <section style={{ padding: "90px 24px", background: cardBg }}>
         <div style={{ maxWidth: 1000, margin: "0 auto" }}>
@@ -241,23 +273,28 @@ export default function ConvoRallyHome() {
 
       {/* PRICING / FOUNDING 25 */}
       <section id="pricing" style={{ padding: "90px 24px", scrollMarginTop: 60 }}>
-        <div style={{ maxWidth: 1000, margin: "0 auto" }}>
-          <FadeIn><h2 style={{ ...h2, marginBottom: 14 }}>Try it on real jobs before you pay a dime.</h2>
-            <p style={{ fontSize: 17, color: mid, lineHeight: 1.7, maxWidth: 600, marginBottom: 40 }}>Your first two projects are free. No card needed. If it saves you one argument over a change, you{"’"}ll know.</p></FadeIn>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: 20 }}>
-            <FadeIn><div style={{ background: cardBg, border: `1px solid ${border}`, borderRadius: 16, padding: "28px 26px", height: "100%" }}>
-              <h3 style={{ fontFamily: serif, fontSize: 26, fontWeight: 400, marginBottom: 6 }}>Free account</h3>
-              <p style={{ fontSize: 15, color: mid, marginBottom: 20 }}>Your first 2 projects</p>
-              {["One job chat per project", "Quick estimates", "Quick invoices", "Quick change orders, being connected to estimates and invoices now"].map((f) => (<p key={f} style={{ fontSize: 15, lineHeight: 1.5, padding: "8px 0", borderTop: `1px solid ${border}` }}>{f}</p>))}
-              <p style={{ fontSize: 14, color: mid, lineHeight: 1.6, marginTop: 16 }}>After that, simple per-project pricing. You only pay on jobs you{"’"}re actually running.</p>
-            </div></FadeIn>
-            <FadeIn delay={0.08}><div style={{ background: navy, color: "#fff", borderRadius: 16, padding: "28px 26px", height: "100%" }}>
-              <h3 style={{ fontFamily: serif, fontSize: 26, fontWeight: 400, marginBottom: 6 }}>Founding 25</h3>
-              <p style={{ fontSize: 15, color: "rgba(255,255,255,0.7)", marginBottom: 20 }}>For the first 25 contractors who sign up</p>
-              {["Everything in the free account", "Change orders with customer approval today, through the full system", "Founder pricing, locked in", "A one-on-one setup call with Steve"].map((f) => (<p key={f} style={{ fontSize: 15, lineHeight: 1.5, padding: "8px 0", borderTop: "1px solid rgba(255,255,255,0.14)" }}>{f}</p>))}
-              <a href="#join" style={{ display: "inline-block", marginTop: 22, background: "#fff", color: navy, padding: "13px 26px", borderRadius: 10, fontSize: 15, fontWeight: 600, textDecoration: "none" }}>Claim a spot</a>
-            </div></FadeIn>
+        <div style={{ maxWidth: 1080, margin: "0 auto" }}>
+          <FadeIn><h2 style={{ ...h2, marginBottom: 14 }}>It{"\u2019"}s not project management. It{"\u2019"}s proof.</h2>
+            <p style={{ fontSize: 17, color: mid, lineHeight: 1.7, maxWidth: 620, marginBottom: 40 }}>One unbilled change costs more than a year of ConvoRally. Start free on two real jobs. Upgrade when it{"\u2019"}s earned it.</p></FadeIn>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(250px, 1fr))", gap: 18 }}>
+            {plans.map((pl, i) => (
+              <FadeIn key={pl.name} delay={i * 0.06}><div style={{ background: cardBg, border: `1px solid ${pl.name === "Full" ? navy : border}`, borderRadius: 16, padding: "28px 24px", height: "100%", display: "flex", flexDirection: "column" }}>
+                <h3 style={{ fontFamily: serif, fontSize: 26, fontWeight: 400 }}>{pl.name}</h3>
+                <p style={{ fontSize: 14, color: mid, margin: "4px 0 16px", minHeight: 42, lineHeight: 1.5 }}>{pl.who}</p>
+                <p style={{ marginBottom: 18 }}><span style={{ fontSize: 38, fontWeight: 600, letterSpacing: "-0.02em" }}>{pl.price}</span><span style={{ fontSize: 15, color: mid }}>{pl.per}</span></p>
+                {pl.items.map((f) => (<p key={f} style={{ fontSize: 14, lineHeight: 1.5, padding: "8px 0", borderTop: `1px solid ${border}` }}>{f}</p>))}
+                <a href="#join" style={{ marginTop: "auto", paddingTop: 20, display: "block", textDecoration: "none" }}><span style={{ display: "block", textAlign: "center", background: pl.name === "Full" ? navy : "transparent", color: pl.name === "Full" ? "#fff" : navy, border: `1.5px solid ${navy}`, padding: "12px 0", borderRadius: 10, fontSize: 15, fontWeight: 600 }}>{pl.name === "Free" ? "Start free" : `Choose ${pl.name}`}</span></a>
+              </div></FadeIn>
+            ))}
           </div>
+          <FadeIn><div style={{ background: navy, color: "#fff", borderRadius: 16, padding: "30px 28px", marginTop: 20, display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: 24, alignItems: "center" }}>
+            <div>
+              <h3 style={{ fontFamily: serif, fontSize: 28, fontWeight: 400, marginBottom: 6 }}>Founding 25</h3>
+              <p style={{ fontSize: 15, color: "rgba(255,255,255,0.72)", lineHeight: 1.6 }}>For the first 25 contractors. The Full plan for <strong style={{ color: "#fff" }}>$99/month, locked in for life</strong>, plus a setup call where Steve builds your starter templates with you.</p>
+            </div>
+            <div style={{ textAlign: "right" }}><a href="#join" style={{ display: "inline-block", background: "#fff", color: navy, padding: "13px 26px", borderRadius: 10, fontSize: 15, fontWeight: 600, textDecoration: "none" }}>Claim a spot</a></div>
+          </div></FadeIn>
+          <FadeIn><p style={{ fontSize: 14, color: mid, textAlign: "center", marginTop: 22 }}>No contract. No card to start. Change plans or cancel any month.</p></FadeIn>
         </div>
       </section>
 
@@ -284,6 +321,15 @@ export default function ConvoRallyHome() {
                   <option value="repair-handyman">Repair or handyman</option>
                   <option value="trade-sub">Trade sub (plumbing, electrical, HVAC, etc.)</option>
                   <option value="other">Something else</option>
+                </select>
+              </label>
+              <label style={{ fontSize: 14, fontWeight: 600 }}>Which plan are you leaning toward? <span style={{ color: soft, fontWeight: 400 }}>(optional)</span>
+                <select value={form.plan} onChange={update("plan")} style={{ ...input, marginTop: 6 }}>
+                  <option value="">Not sure yet</option>
+                  <option value="free">Free</option>
+                  <option value="quick">Quick</option>
+                  <option value="full">Full</option>
+                  <option value="founding-25">Founding 25</option>
                 </select>
               </label>
               <label style={{ fontSize: 14, fontWeight: 600 }}>How do you handle change orders today? <span style={{ color: soft, fontWeight: 400 }}>(optional)</span><textarea rows={3} value={form.today} onChange={update("today")} placeholder="Paper forms, texts, a handshake, nothing at all..." style={{ ...input, marginTop: 6, resize: "vertical" }} /></label>
