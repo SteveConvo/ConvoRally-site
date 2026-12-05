@@ -11,6 +11,8 @@ The company was founded by Steve Batts, a licensed contractor since 1998 and own
 - [Homepage](https://www.convorally.com/): The problem (undocumented changes and lost records), how a change order works, real job stories, pricing, and Founding 25 signup.
 - [How It Works](https://www.convorally.com/how-it-works): The quick tools and the full system: records each party keeps, reusable estimates, phased workflows, scheduling, and payment.
 - [Why ConvoRally Exists](https://www.convorally.com/why): The founder's origin story.
+- [Field Notes](https://www.convorally.com/insights): Job stories and plain advice on change orders, approvals, and getting paid.
+- [Free Change Order Form](https://www.convorally.com/change-order-template): A one-page printable change order form (PDF) for contractors.
 
 ## Pricing
 

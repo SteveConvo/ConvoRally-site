@@ -55,8 +55,8 @@ const plans = [
   { name: "Full", price: "$149", per: "/month", who: "Remodelers and GCs running subs and vendors", items: ["Everything in Quick", "Change orders inside the full workflow", "Smart contracts", "Workflows and phases built from task cards", "Sub and vendor management, crew hours by task", "Estimate templates and forms", "Scheduling synced with Google Calendar", "Invoicing by card, ACH, or check"] },
 ];
 
-const navTabs = [{ label: "The problem", href: "#problem" }, { label: "How it works", href: "#how" }, { label: "Features", href: "/how-it-works" }, { label: "Pricing", href: "#pricing" }];
-const mobileTabs = [{ label: "Pricing", href: "#pricing" }, { label: "How it works", href: "#how" }, { label: "Features", href: "/how-it-works" }];
+const navTabs = [{ label: "The problem", href: "#problem" }, { label: "How it works", href: "#how" }, { label: "Features", href: "/how-it-works" }, { label: "Field notes", href: "/insights" }, { label: "Pricing", href: "#pricing" }];
+const mobileTabs = [{ label: "Pricing", href: "#pricing" }, { label: "How it works", href: "#how" }, { label: "Features", href: "/how-it-works" }, { label: "Field notes", href: "/insights" }];
 
 const trades = [
   { title: "Remodelers", desc: "Kitchens, baths, additions, sunrooms: the jobs where one change leads to three more." },
@@ -362,8 +362,8 @@ export default function ConvoRallyHome() {
       {/* FOOTER */}
       <footer style={{ padding: "52px 24px 36px", maxWidth: 1000, margin: "0 auto" }}>
         <p style={{ fontFamily: serif, fontSize: "clamp(22px, 3vw, 30px)", textAlign: "center", marginBottom: 28 }}>If it{"’"}s not written, it{"’"}s not real.</p>
-        <div style={{ display: "flex", justifyContent: "center", gap: 24, flexWrap: "wrap", marginBottom: 24 }}>
-          {[{ l: "How it works", h: "/how-it-works" }, { l: "Why ConvoRally", h: "/why" }, { l: "Pricing", h: "#pricing" }, { l: "Book a demo", h: "/demo" }, { l: "sales@convorally.com", h: "mailto:sales@convorally.com" }].map((x) => (<a key={x.l} href={x.h} style={{ fontSize: 13, color: mid, textDecoration: "none" }}>{x.l}</a>))}
+        <div style={{ display: "flex", justifyContent: "center", gap: "12px 24px", flexWrap: "wrap", marginBottom: 24 }}>
+          {[{ l: "Field notes", h: "/insights" }, { l: "Free change order form", h: "/change-order-template" }, { l: "How it works", h: "/how-it-works" }, { l: "Why ConvoRally", h: "/why" }, { l: "Pricing", h: "#pricing" }, { l: "Book a demo", h: "/demo" }, { l: "sales@convorally.com", h: "mailto:sales@convorally.com" }].map((x) => (<a key={x.l} href={x.h} style={{ fontSize: 13, color: mid, textDecoration: "none" }}>{x.l}</a>))}
         </div>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 12, borderTop: `1px solid ${border}`, paddingTop: 20 }}><div style={{ display: "flex", alignItems: "center", gap: 8 }}><img src={LOGO_SRC} alt="" style={{ width: 22, height: 22, objectFit: "contain" }} /><span style={{ fontFamily: serif, fontSize: 15, color: mid }}>ConvoRally</span></div><p style={{ fontSize: 12, color: mid }}>{"©"} 2026 ConvoRally</p></div>
       </footer>

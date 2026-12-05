@@ -8,6 +8,8 @@ export default function robots() {
     rules: {
       userAgent: "*",
       allow: "/",
+      // The private writing screen and its behind-the-scenes endpoints.
+      disallow: ["/studio", "/api/"],
     },
     sitemap: `${SITE_URL}/sitemap.xml`,
     host: SITE_URL,
